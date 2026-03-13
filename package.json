@@ -1,0 +1,21 @@
+{
+  "name": "reporting.matthewchiang.site",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "express": "^5.2.1",
+    "express-session": "^1.19.0",
+    "mysql": "^2.18.1",
+    "mysql2": "^3.19.0",
+    "pm2": "^6.0.14"
+  }
+}
